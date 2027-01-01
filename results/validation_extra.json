@@ -1,0 +1,132 @@
+{
+ "crit": [
+  {
+   "which": "bounded_p2",
+   "expect": "bounded",
+   "got": "bounded",
+   "rule": "critical: Puiseux fit (overridden by certificate)",
+   "p": 2.000000000000002,
+   "ref_unbounded": false,
+   "ok": true
+  },
+  {
+   "which": "unbounded_p43",
+   "expect": "unbounded",
+   "got": "unbounded",
+   "rule": "critical: Puiseux fit",
+   "p": 1.3331199896736865,
+   "ref_unbounded": true,
+   "ok": true
+  }
+ ],
+ "inf": [
+  {
+   "beta": 0.3,
+   "count": 37,
+   "sum": 37
+  },
+  {
+   "beta": 0.8,
+   "count": 37,
+   "sum": 37
+  },
+  {
+   "beta": 1.0,
+   "count": 37,
+   "sum": 37
+  },
+  {
+   "beta": 1.5,
+   "count": 20,
+   "sum": 20
+  },
+  {
+   "beta": 3.0,
+   "count": 20,
+   "sum": 20
+  }
+ ],
+ "b0": [
+  {
+   "a": -1.0,
+   "count": 43,
+   "sum": 43
+  },
+  {
+   "a": -0.3,
+   "count": 50,
+   "sum": 50
+  },
+  {
+   "a": 0.0,
+   "count": 44,
+   "sum": 44
+  },
+  {
+   "a": 0.7,
+   "count": 63,
+   "sum": 63
+  }
+ ],
+ "n1": {
+  "count": 300,
+  "ok": 300
+ },
+ "comp": [
+  {
+   "beta": 0.7,
+   "qkind": "indefinite",
+   "slsqp_points": 338,
+   "missing_from_kkt_list": 0
+  },
+  {
+   "beta": 0.7,
+   "qkind": "one_negative",
+   "slsqp_points": 370,
+   "missing_from_kkt_list": 0
+  },
+  {
+   "beta": 1.0,
+   "qkind": "indefinite",
+   "slsqp_points": 132,
+   "missing_from_kkt_list": 0
+  },
+  {
+   "beta": 1.0,
+   "qkind": "one_negative",
+   "slsqp_points": 292,
+   "missing_from_kkt_list": 0
+  },
+  {
+   "beta": 1.5,
+   "qkind": "indefinite",
+   "slsqp_points": 96,
+   "missing_from_kkt_list": 0
+  },
+  {
+   "beta": 1.5,
+   "qkind": "one_negative",
+   "slsqp_points": 161,
+   "missing_from_kkt_list": 0
+  },
+  {
+   "beta": 3.0,
+   "qkind": "indefinite",
+   "slsqp_points": 48,
+   "missing_from_kkt_list": 0
+  },
+  {
+   "beta": 3.0,
+   "qkind": "one_negative",
+   "slsqp_points": 80,
+   "missing_from_kkt_list": 0
+  }
+ ],
+ "remark": {
+  "ell": 1.0,
+  "chi": -2.0,
+  "global_min": 0.0,
+  "local": true,
+  "strict": true
+ }
+}

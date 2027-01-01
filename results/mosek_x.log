@@ -1,0 +1,178 @@
+   n=100 x_gap -9.0e-09 recovery 0.000
+100 beta_0.8_generic 1 Optimal gap 6.8e-10 proc 0.02s sdp 1.10s
+   n=100 x_gap -2.0e-09 recovery 0.000
+100 beta_0.8_generic 2 Optimal gap 1.6e-10 proc 0.01s sdp 0.04s
+   n=100 x_gap -4.2e-09 recovery 0.000
+100 beta_0.8_generic 3 Optimal gap 5.7e-10 proc 0.01s sdp 0.04s
+   n=100 x_gap -6.6e-10 recovery 0.000
+100 beta_1.0_generic 1 Optimal gap 5.2e-11 proc 0.01s sdp 0.04s
+   n=100 x_gap -1.0e-09 recovery 0.000
+100 beta_1.0_generic 2 Optimal gap 1.3e-10 proc 0.01s sdp 0.05s
+   n=100 x_gap -2.0e-09 recovery 0.000
+100 beta_1.0_generic 3 Optimal gap 3.0e-10 proc 0.01s sdp 0.04s
+   n=100 x_gap -3.7e-09 recovery 0.000
+100 beta_1.4_generic 1 Optimal gap 1.4e-09 proc 0.02s sdp 0.04s
+100 beta_1.4_generic 2 Certificate gap nan proc 0.01s sdp 0.10s
+   n=100 x_gap -7.9e-09 recovery 0.000
+100 beta_1.4_generic 3 Optimal gap 1.9e-09 proc 0.02s sdp 0.04s
+   n=100 x_gap 1.1e-10 recovery 0.000
+100 beta_1.4_heavy_neg 1 Optimal gap 3.2e-11 proc 0.04s sdp 0.05s
+   n=100 x_gap -4.7e-09 recovery 0.000
+100 beta_1.4_heavy_neg 2 Optimal gap 3.3e-09 proc 0.04s sdp 0.05s
+100 beta_1.4_heavy_neg 3 Certificate gap nan proc 0.03s sdp 0.10s
+100 beta_1.4_unbounded 1 Certificate gap nan proc 0.01s sdp 0.06s
+100 beta_1.4_unbounded 2 Certificate gap nan proc 0.01s sdp 0.08s
+100 beta_1.4_unbounded 3 Certificate gap nan proc 0.01s sdp 0.07s
+   n=100 x_gap -2.0e-10 recovery 0.000
+100 apex_local 1 Optimal gap 2.4e-12 proc 0.02s sdp 0.04s
+   n=100 x_gap -2.9e-10 recovery 0.000
+100 apex_local 2 Optimal gap 1.9e-12 proc 0.02s sdp 0.04s
+   n=100 x_gap -1.0e-09 recovery 0.000
+100 apex_local 3 Optimal gap 1.3e-11 proc 0.02s sdp 0.03s
+   n=100 x_gap -4.2e-09 recovery 0.000
+100 apex_nonlocal 1 Optimal gap 9.1e-11 proc 0.02s sdp 0.04s
+   n=100 x_gap -1.2e-08 recovery 0.000
+100 apex_nonlocal 2 Optimal gap 2.2e-10 proc 0.02s sdp 0.04s
+   n=100 x_gap -1.6e-09 recovery 0.000
+100 apex_nonlocal 3 Optimal gap 3.8e-11 proc 0.02s sdp 0.04s
+100 apex_local_unbounded 1 Certificate gap nan proc 0.01s sdp 0.07s
+100 apex_local_unbounded 2 Certificate gap nan proc 0.01s sdp 0.07s
+100 apex_local_unbounded 3 Certificate gap nan proc 0.01s sdp 0.07s
+   n=100 x_gap -5.7e-10 recovery 0.009
+100 singular_nullity1 1 Optimal gap 2.7e-10 proc 0.08s sdp 0.05s
+   n=100 x_gap -4.6e-10 recovery 0.001
+100 singular_nullity1 2 Optimal gap 2.2e-10 proc 0.08s sdp 0.06s
+   n=100 x_gap -2.2e-09 recovery 0.001
+100 singular_nullity1 3 Optimal gap 9.0e-10 proc 0.09s sdp 0.04s
+   n=100 x_gap -8.5e-10 recovery 0.001
+100 singular_nullity2 1 Optimal gap 4.1e-10 proc 0.09s sdp 0.04s
+   n=100 x_gap -1.0e-09 recovery 0.001
+100 singular_nullity2 2 Optimal gap 5.4e-10 proc 0.10s sdp 0.04s
+   n=100 x_gap -6.2e-10 recovery 0.001
+100 singular_nullity2 3 Optimal gap 2.9e-10 proc 0.10s sdp 0.05s
+   n=100 x_gap -7.5e-09 recovery 0.000
+100 ident_singular_beta1 1 Optimal gap 7.9e-10 proc 0.00s sdp 0.04s
+   n=100 x_gap -3.5e-09 recovery 0.000
+100 ident_singular_beta1 2 Optimal gap 8.0e-10 proc 0.00s sdp 0.05s
+   n=100 x_gap -2.3e-09 recovery 0.000
+100 ident_singular_beta1 3 Optimal gap 2.3e-10 proc 0.00s sdp 0.05s
+   n=500 x_gap -1.6e-09 recovery 0.000
+500 beta_0.8_generic 1 Optimal gap 3.5e-11 proc 0.08s sdp 3.19s
+   n=500 x_gap -1.7e-09 recovery 0.000
+500 beta_0.8_generic 2 Optimal gap 1.7e-11 proc 0.08s sdp 3.23s
+   n=500 x_gap -3.9e-09 recovery 0.000
+500 beta_0.8_generic 3 Optimal gap 9.5e-11 proc 0.08s sdp 2.74s
+   n=500 x_gap -2.7e-09 recovery 0.000
+500 beta_1.0_generic 1 Optimal gap 6.4e-11 proc 0.07s sdp 3.03s
+   n=500 x_gap -3.4e-09 recovery 0.000
+500 beta_1.0_generic 2 Optimal gap 7.3e-11 proc 0.08s sdp 2.99s
+   n=500 x_gap -8.5e-10 recovery 0.000
+500 beta_1.0_generic 3 Optimal gap 3.4e-11 proc 0.07s sdp 3.02s
+   n=500 x_gap -7.6e-10 recovery 0.000
+500 beta_1.4_generic 1 Optimal gap 1.3e-10 proc 0.08s sdp 3.80s
+   n=500 x_gap -6.3e-09 recovery 0.000
+500 beta_1.4_generic 2 Optimal gap 3.2e-10 proc 0.09s sdp 3.18s
+   n=500 x_gap -5.5e-09 recovery 0.000
+500 beta_1.4_generic 3 Optimal gap 5.7e-10 proc 0.08s sdp 3.34s
+   n=500 x_gap -3.4e-09 recovery 0.000
+500 beta_1.4_heavy_neg 1 Optimal gap 3.5e-09 proc 0.19s sdp 4.20s
+   n=500 x_gap -4.3e-09 recovery 0.000
+500 beta_1.4_heavy_neg 2 Optimal gap 7.5e-09 proc 0.18s sdp 4.81s
+   n=500 x_gap -4.3e-09 recovery 0.000
+500 beta_1.4_heavy_neg 3 Optimal gap 7.0e-09 proc 0.18s sdp 4.36s
+500 beta_1.4_unbounded 1 Certificate gap nan proc 0.02s sdp 5.09s
+500 beta_1.4_unbounded 2 Certificate gap nan proc 0.02s sdp 6.31s
+500 beta_1.4_unbounded 3 Certificate gap nan proc 0.02s sdp 6.51s
+   n=500 x_gap -6.0e-10 recovery 0.000
+500 apex_local 1 Optimal gap 2.2e-11 proc 0.08s sdp 2.72s
+   n=500 x_gap -4.1e-09 recovery 0.000
+500 apex_local 2 Optimal gap 2.1e-10 proc 0.08s sdp 2.53s
+   n=500 x_gap -6.3e-10 recovery 0.000
+500 apex_local 3 Optimal gap 3.6e-11 proc 0.08s sdp 2.77s
+   n=500 x_gap -1.4e-09 recovery 0.000
+500 apex_nonlocal 1 Optimal gap 1.2e-10 proc 0.08s sdp 2.99s
+   n=500 x_gap -4.9e-10 recovery 0.000
+500 apex_nonlocal 2 Optimal gap 1.3e-11 proc 0.08s sdp 3.18s
+   n=500 x_gap -7.2e-09 recovery 0.000
+500 apex_nonlocal 3 Optimal gap 2.1e-10 proc 0.08s sdp 2.97s
+500 apex_local_unbounded 1 Certificate gap nan proc 0.04s sdp 6.54s
+500 apex_local_unbounded 2 Certificate gap nan proc 0.04s sdp 6.78s
+500 apex_local_unbounded 3 Certificate gap nan proc 0.04s sdp 6.29s
+   n=500 x_gap -2.1e-09 recovery 0.027
+500 singular_nullity1 1 Optimal gap 6.5e-10 proc 0.41s sdp 3.13s
+   n=500 x_gap -3.9e-10 recovery 0.026
+500 singular_nullity1 2 Optimal gap 1.3e-10 proc 0.45s sdp 3.35s
+   n=500 x_gap -7.3e-10 recovery 0.027
+500 singular_nullity1 3 Optimal gap 2.3e-10 proc 0.43s sdp 3.93s
+   n=500 x_gap -2.6e-10 recovery 0.026
+500 singular_nullity2 1 Optimal gap 9.2e-11 proc 0.49s sdp 3.35s
+   n=500 x_gap -3.0e-09 recovery 0.026
+500 singular_nullity2 2 Optimal gap 8.7e-10 proc 0.42s sdp 3.96s
+   n=500 x_gap -2.1e-10 recovery 0.028
+500 singular_nullity2 3 Optimal gap 7.5e-11 proc 0.45s sdp 3.33s
+   n=500 x_gap -1.1e-09 recovery 0.000
+500 ident_singular_beta1 1 Optimal gap 1.2e-10 proc 0.07s sdp 3.53s
+   n=500 x_gap -1.0e-08 recovery 0.000
+500 ident_singular_beta1 2 Optimal gap 1.1e-09 proc 0.07s sdp 3.32s
+   n=500 x_gap -1.9e-09 recovery 0.000
+500 ident_singular_beta1 3 Optimal gap 4.8e-10 proc 0.07s sdp 4.19s
+   n=1000 x_gap -8.1e-09 recovery 0.002
+1000 beta_0.8_generic 1 Optimal gap 2.5e-11 proc 0.33s sdp 24.22s
+   n=1000 x_gap 1.8e-09 recovery 0.002
+1000 beta_0.8_generic 2 Optimal gap 4.1e-11 proc 0.29s sdp 24.23s
+   n=1000 x_gap -3.8e-09 recovery 0.002
+1000 beta_0.8_generic 3 Optimal gap 5.1e-11 proc 0.34s sdp 24.19s
+   n=1000 x_gap -1.3e-09 recovery 0.002
+1000 beta_1.0_generic 1 Optimal gap 1.5e-11 proc 0.44s sdp 23.05s
+   n=1000 x_gap -3.2e-09 recovery 0.002
+1000 beta_1.0_generic 2 Optimal gap 3.9e-11 proc 0.32s sdp 23.29s
+   n=1000 x_gap -2.2e-09 recovery 0.002
+1000 beta_1.0_generic 3 Optimal gap 5.4e-12 proc 0.31s sdp 22.66s
+   n=1000 x_gap -2.3e-09 recovery 0.002
+1000 beta_1.4_generic 1 Optimal gap 1.8e-10 proc 0.33s sdp 25.65s
+   n=1000 x_gap -7.6e-09 recovery 0.002
+1000 beta_1.4_generic 2 Optimal gap 4.4e-10 proc 0.34s sdp 23.78s
+   n=1000 x_gap -2.5e-09 recovery 0.002
+1000 beta_1.4_generic 3 Optimal gap 1.4e-10 proc 0.33s sdp 23.70s
+   n=1000 x_gap -1.6e-09 recovery 0.002
+1000 beta_1.4_heavy_neg 1 Optimal gap 3.5e-09 proc 0.63s sdp 37.30s
+   n=1000 x_gap -6.0e-09 recovery 0.002
+1000 beta_1.4_heavy_neg 2 Optimal gap 1.9e-09 proc 0.63s sdp 28.00s
+   n=1000 x_gap -1.1e-08 recovery 0.002
+1000 beta_1.4_heavy_neg 3 Optimal gap 1.7e-08 proc 0.71s sdp 34.52s
+1000 beta_1.4_unbounded 1 Certificate gap nan proc 0.12s sdp 81.21s
+1000 beta_1.4_unbounded 2 Certificate gap nan proc 0.12s sdp 99.27s
+1000 beta_1.4_unbounded 3 Certificate gap nan proc 0.12s sdp 81.61s
+   n=1000 x_gap -5.0e-10 recovery 0.002
+1000 apex_local 1 Optimal gap 3.6e-11 proc 0.30s sdp 22.32s
+   n=1000 x_gap -5.6e-09 recovery 0.002
+1000 apex_local 2 Optimal gap 2.1e-10 proc 0.30s sdp 20.82s
+   n=1000 x_gap -3.1e-10 recovery 0.002
+1000 apex_local 3 Optimal gap 1.6e-11 proc 0.28s sdp 23.32s
+   n=1000 x_gap -5.9e-09 recovery 0.002
+1000 apex_nonlocal 1 Optimal gap 1.3e-10 proc 0.32s sdp 24.17s
+   n=1000 x_gap -1.0e-09 recovery 0.002
+1000 apex_nonlocal 2 Optimal gap 2.8e-11 proc 0.32s sdp 22.33s
+   n=1000 x_gap -1.6e-08 recovery 0.002
+1000 apex_nonlocal 3 Optimal gap 5.0e-10 proc 0.32s sdp 22.78s
+1000 apex_local_unbounded 1 Certificate gap nan proc 0.16s sdp 44.29s
+1000 apex_local_unbounded 2 Certificate gap nan proc 0.17s sdp 47.35s
+1000 apex_local_unbounded 3 Certificate gap nan proc 0.16s sdp 43.07s
+   n=1000 x_gap -5.6e-09 recovery 0.149
+1000 singular_nullity1 1 Optimal gap 1.7e-09 proc 1.56s sdp 29.77s
+   n=1000 x_gap -6.7e-09 recovery 0.139
+1000 singular_nullity1 2 Optimal gap 2.0e-09 proc 1.35s sdp 31.08s
+   n=1000 x_gap -1.3e-09 recovery 0.136
+1000 singular_nullity1 3 Optimal gap 3.9e-10 proc 1.37s sdp 28.14s
+   n=1000 x_gap -7.3e-09 recovery 0.139
+1000 singular_nullity2 1 Optimal gap 2.3e-09 proc 1.54s sdp 25.22s
+   n=1000 x_gap -2.5e-09 recovery 0.140
+1000 singular_nullity2 2 Optimal gap 7.5e-10 proc 1.65s sdp 25.68s
+   n=1000 x_gap -1.5e-09 recovery 0.146
+1000 singular_nullity2 3 Optimal gap 4.7e-10 proc 1.60s sdp 28.45s
+   n=1000 x_gap -3.1e-09 recovery 0.002
+1000 ident_singular_beta1 1 Optimal gap 5.4e-10 proc 0.35s sdp 27.25s
+   n=1000 x_gap -7.3e-10 recovery 0.002
+1000 ident_singular_beta1 2 Optimal gap 1.3e-10 proc 0.35s sdp 25.58s
+   n=1000 x_gap -1.4e-09 recovery 0.002
+1000 ident_singular_beta1 3 Optimal gap 2.5e-10 proc 0.34s sdp 29.16s
